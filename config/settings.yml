@@ -1,0 +1,4 @@
+plugins:
+  hello_menu_enabled:
+    default: true
+    client: true
